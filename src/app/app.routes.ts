@@ -9,6 +9,8 @@ import { BicicletaCrear } from './componentes/bicicleta-crear/bicicleta-crear';
 import { CrearAcceso } from './componentes/crear-acceso/crear-acceso';
 import { LoginAcceso } from './componentes/login-acceso/login-acceso';
 import { ListarAcceso } from './componentes/listar-acceso/listar-acceso';
+import { RegistrarEstablecimiento } from './componentes/registrar-establecimiento/registrar-establecimiento';
+import { ListarEstablecimiento } from './componentes/listar-establecimiento/listar-establecimiento';
 
 export const routes: Routes = [
     {
@@ -50,5 +52,14 @@ export const routes: Routes = [
     {
         path: "bicicleta-crear",
         component: BicicletaCrear
+    },
+    {
+        path: "registrar-establecimiento",
+        component: RegistrarEstablecimiento
+    }
+    ,
+    {
+        path: "listar-establecimiento",
+        component: ListarEstablecimiento
     }
 ];
